@@ -1,0 +1,1 @@
+This project analyzes IMDB movie data using SQL to uncover insights on genres, ratings, and trends. It involves data cleaning, aggregation, and querying to identify top-performing movies and audience preferences, showcasing practical SQL and data analysis skills for real-world problem solving.
